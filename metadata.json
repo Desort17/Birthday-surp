@@ -1,0 +1,6 @@
+{
+  "name": "Happy Birthday Antje - Romantic 3D Celebration",
+  "description": "An interactive, romantic birthday experience for Antje with 3D shaders, vinyl music player, photo gallery, love letters, bento box, candle blowing, and gift unboxing.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
